@@ -182,3 +182,35 @@ h1 { font-family: Georgia, serif; font-weight: 400; font-size: clamp(2.75rem, 5.
   .cv-document h2 { break-after: avoid; }
   .cv-document li { break-inside: avoid; }
 }
+
+.project-portfolio { margin-top: clamp(3rem, 7vw, 5.5rem); }
+.project-portfolio > .detail { margin: .65rem 0 1.35rem; }
+.project-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; align-items: start; }
+.project-card { border: 1px solid var(--line); border-radius: var(--rounded); background: var(--white); overflow: hidden; }
+.project-preview { min-height: 10rem; padding: 1.2rem; display: grid; gap: .35rem; align-content: center; color: var(--ink); }
+.optical-preview { background: #daf4f2; }
+.lidar-preview { background: #e0efff; }
+.river-preview { background: #eae9ff; }
+.preview-title { font-size: .85rem; font-weight: 730; }
+.preview-track { display: grid; grid-template-columns: 3rem 1fr auto; gap: .6rem; align-items: center; font-size: .82rem; }
+.preview-dot { display: block; height: .38rem; background: #b7d8df; border-radius: 1rem; position: relative; }
+.preview-dot::after { content: ""; position: absolute; top: -.17rem; width: .7rem; height: .7rem; border-radius: 50%; background: #186468; }
+.radar-dot::after { left: 22%; }
+.optical-dot::after { left: 69%; }
+.canopy-bars { display: flex; gap: .45rem; height: 2.75rem; align-items: end; }
+.canopy-bars i { width: 14%; border-radius: .2rem .2rem 0 0; background: #2d6ba4; height: .5%; min-height: 2px; }
+.canopy-bars i:nth-child(2) { height: 20%; }
+.canopy-bars i:nth-child(3) { height: 60%; }
+.canopy-bars i:nth-child(4) { height: 100%; }
+.preview-offset { display: flex; align-items: baseline; gap: .7rem; font-size: 1.45rem; font-weight: 750; }
+.project-copy { padding: 1.2rem; }
+.project-copy h4 { margin: 0 0 .6rem; font-size: 1.25rem; line-height: 1.25; }
+.project-copy p:not(.method) { color: var(--muted); margin-bottom: .7rem; }
+.project-copy summary { cursor: pointer; min-height: 44px; padding-block: .55rem; font-weight: 700; color: var(--blue); }
+.project-copy details { border-top: 1px solid var(--line); }
+.project-copy details a { color: var(--blue); }
+.icon-links { justify-content: flex-start; }
+.site-footer .icon-links a { width: 2.8rem; height: 2.8rem; justify-content: center; border: 1px solid #51718f; border-radius: .65rem; }
+.icon-links svg { width: 1.3rem; height: 1.3rem; }
+.site-footer .icon-links a:hover { background: #193e5f; }
+@media (max-width: 800px) { .project-grid { grid-template-columns: minmax(0, 1fr); } }
