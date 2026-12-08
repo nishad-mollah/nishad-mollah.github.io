@@ -63,24 +63,24 @@ nav a:hover, .site-footer a:hover { text-decoration: underline; }
   background: #071727;
 }
 .hero-inner {
-  width: min(100% - 3.5rem, 72rem);
+  width: min(100% - 4.5rem, 74rem);
   margin-inline: auto;
   padding-block: clamp(3rem, 7vw, 6.5rem);
 }
 .hero-visual {
   position: absolute;
   z-index: -1;
-  inset: 0 0 0 23%;
+  inset: 0 0 0 19%;
   margin: 0;
 }
 .hero-visual::after {
   position: absolute;
   inset: 0;
   content: "";
-  background: linear-gradient(90deg, #071727, rgb(7 23 39 / 77%) 17%, rgb(7 23 39 / 25%) 50%, transparent 74%);
+  background: linear-gradient(90deg, #071727 0%, rgb(7 23 39 / 92%) 7%, rgb(7 23 39 / 60%) 20%, rgb(7 23 39 / 14%) 35%, transparent 48%);
 }
-.hero-image { width: 100%; height: 100%; object-fit: cover; object-position: center top; filter: saturate(.64); }
-.intro { max-width: 32rem; }
+.hero-image { width: 100%; height: 100%; object-fit: cover; object-position: center top; }
+.intro { max-width: clamp(18rem, 33vw, 29rem); }
 .eyebrow { color: var(--blue); font-size: .79rem; line-height: 1.45; font-weight: 750; letter-spacing: .095em; text-transform: uppercase; }
 .hero .eyebrow { color: #bde6ff; }
 h1 { font-family: Georgia, serif; font-weight: 400; font-size: clamp(2.75rem, 5.6vw, 5.1rem); letter-spacing: -.06em; margin: .6rem 0 1rem; }
@@ -156,8 +156,10 @@ h1 { font-family: Georgia, serif; font-weight: 400; font-size: clamp(2.75rem, 5.
   .nav-contact { padding-inline: 0; border: 0; }
   .hero { display: flex; flex-direction: column; min-height: 0; }
   .hero-visual { position: relative; inset: auto; order: -1; width: 100%; z-index: 0; }
-  .hero-visual::after { display: none; }
-  .hero-image { height: auto; object-fit: contain; }
+  .hero-visual { aspect-ratio: 1.24; }
+  .hero-visual::after { background: linear-gradient(180deg, transparent 77%, rgb(7 23 39 / 55%) 90%, #071727 100%); }
+  .hero-image { height: 100%; object-fit: cover; object-position: 94% top; }
+  .intro { max-width: 32rem; }
   .hero-inner { width: min(100% - 2rem, 72rem); padding-block: 1.8rem 2.3rem; }
   h1 { font-size: clamp(2.65rem, 10vw, 4.25rem); }
   .three-column, .background-grid, .feature { grid-template-columns: minmax(0, 1fr); }
