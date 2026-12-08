@@ -1,0 +1,17 @@
+# Nishad Mollah · Research Portfolio
+
+A static academic portfolio hosted on [GitHub Pages](https://nishad-mollah.github.io/). The site covers research interests, a selected mapping project, education, applied GIS experience, and public research repositories.
+
+## Run locally
+
+Open `index.html` in a browser, or run `python -m http.server 8000` from this folder and visit `http://localhost:8000`.
+
+## Edit and publish
+
+- Update `index.html` for content and `style.css` for styling.
+- Store image assets in `assets/` and retain their descriptive alternative text.
+- GitHub Pages publishes the root directory of the `main` branch.
+
+## Source material
+
+The headshot, 3D Bangladesh land-cover map, and project description come from Nishad's [public LinkedIn post](https://www.linkedin.com/posts/nishadmollah_gis-arcgispro-esri-activity-7397938159151403008-6AgE). Education and professional details are summarized from his [public LinkedIn profile](https://bd.linkedin.com/in/nishadmollah). The three featured toolkits are available from his GitHub profile.
